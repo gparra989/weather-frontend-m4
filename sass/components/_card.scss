@@ -1,0 +1,26 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+.card {
+  border-radius: 30px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transform: scale(1);
+
+  &:hover{
+    cursor: pointer;
+    transform: scale(1.1);
+  }
+}
+
+.card__jumbo {
+  background: linear-gradient(135deg, #a1c4fd 0%, #ffdb99 100%);
+}
+
+
+.tarjeta__description {
+  @include center_txt;
+}
+
+.tarjeta__temp {
+   @include center_txt;
+}

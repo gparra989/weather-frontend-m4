@@ -1,0 +1,16 @@
+@use "../abstracts/mixins" as *;
+
+.hero {
+  background-image: url("../../assets/img/hero-wallpaper.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: fiexd;
+  width: 100%;
+  height: 15rem;
+}
+
+
+.hero__description{
+  @include just_txt;
+}

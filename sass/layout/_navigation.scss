@@ -1,0 +1,7 @@
+@use "../abstracts/variables" as *;
+
+.navbar__bg {
+  background: $navbar-color;
+  box-shadow: 1px 1px 10px black;
+  margin-bottom: 10px;
+}

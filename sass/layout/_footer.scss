@@ -1,0 +1,6 @@
+@use "../abstracts/variables" as *;
+
+.footer{
+  color: $footer-color;
+  background-color: $footer-bg-color;
+}
